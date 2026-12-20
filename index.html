@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shivam Kumar | Aspiring AI Engineer</title>
+<meta name="description" content="Shivam Kumar, final-year B.Tech Computer Science student at IIT Jodhpur. Machine learning, computer vision and systems projects.">
+<meta name="author" content="Shivam Kumar">
+<meta name="theme-color" content="#0B0F19">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shivam Kumar | Aspiring AI Engineer">
+<meta property="og:description" content="Final-year B.Tech CS student at IIT Jodhpur. Machine learning, computer vision and systems projects.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%236366f1'/%3E%3Ctext x='50' y='66' font-size='52' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3ESK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body>
+<div class="preloader" id="preloader"><div class="preloader__logo">SK</div><div class="preloader__bar"><span></span></div></div>
+<canvas class="particles" id="particles"></canvas>
+<div class="glow" id="glow"></div>
+<div class="scroll-progress" id="scroll-progress"></div>
+
+<header class="header" id="header">
+  <nav class="nav container">
+    <a href="#home" class="nav__logo">Shivam<span>.</span></a>
+    <div class="nav__menu" id="nav-menu">
+      <ul class="nav__list">
+        <li><a href="#home" class="nav__link">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#achievements" class="nav__link">Achievements</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#coursework" class="nav__link">Coursework</a></li>
+        <li><a href="#experience" class="nav__link">Experience</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+      <button class="nav__close" id="nav-close" aria-label="Close menu">✕</button>
+    </div>
+    <a href="Shivam_Kumar_Resume.pdf" class="btn btn--sm nav__cta">Resume</a>
+    <button class="nav__toggle" id="nav-toggle" aria-label="Open menu">☰</button>
+  </nav>
+</header>
+
+<main>
+<section class="home container" id="home">
+  <div class="home__grid">
+    <div class="home__content">
+      <span class="badge"><i></i>Open to internships &amp; full-time roles</span>
+      <p class="home__hi">Hi, I'm</p>
+      <h1 class="home__name">Shivam Kumar</h1>
+      <h2 class="home__role"><span id="typed"></span><span class="cursor"></span></h2>
+      <p class="home__text">Final-year B.Tech student at <b>IIT Jodhpur</b> (Engineering Science, major in Computer Science). I build machine learning, computer vision and networked-systems projects, and I'm aiming to work as an AI engineer.</p>
+      <div class="home__buttons">
+        <a href="Shivam_Kumar_Resume.pdf" class="btn">Download Resume</a>
+        <a href="#projects" class="btn btn--ghost">See my work</a>
+      </div>
+      <div class="home__social">
+        <a href="https://github.com/shivamparth123" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/shivam-kumar-338988294/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:shivamkumaronlystudy@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="home__photo"><img src="src/img/profile.jpg" alt="Shivam Kumar" width="320" height="320"></div>
+  </div>
+</section>
+
+<section class="section container" id="about">
+  <p class="section__num" data-reveal>01</p>
+  <h2 class="section__title" data-reveal>About Me</h2>
+  <div class="about" data-reveal>
+    <div>
+      <p>I'm from Gaya, Bihar. I joined IIT Jodhpur in 2023 through the BS Physics programme and later moved to Engineering Science, where I'm majoring in Computer Science (graduating 2027).</p>
+      <p>Most of my projects started as course assignments that I pushed further: reinforcement learning for network congestion, real-time computer vision for gym form, a text editor with Git-like history, and an AI router that runs on your own laptop. I like finding out how things work under the hood, and I try to report results the honest way, including where something doesn't work yet.</p>
+      <p>Outside code I help run events: I was a core member of the ACM Student Chapter and Assistant Head of the Exhibition vertical at Prometeo, our technical and entrepreneurial fest.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b data-count="8">0</b><span>Projects built</span></div>
+      <div class="stat"><b data-count="2" data-suffix="×">0</b><span>JEE Advanced qualified</span></div>
+      <div class="stat"><b data-count="3">0</b><span>Clubs &amp; fests</span></div>
+    </div>
+  </div>
+  <h3 class="sub-title" data-reveal>Education</h3>
+  <div class="timeline">
+    <div class="tl-item" data-reveal><span class="tl-date">2023 – 2027</span><h3>B.Tech, Engineering Science (Major in Computer Science)</h3><p class="tl-org">Indian Institute of Technology Jodhpur</p><p>CPI 7.93 (till 7th semester)</p></div>
+    <div class="tl-item" data-reveal><span class="tl-date">2022</span><h3>Class XII (BSBE)</h3><p class="tl-org">Gaya College, Gaya</p><p>87.8%</p></div>
+    <div class="tl-item" data-reveal><span class="tl-date">2020</span><h3>Class X (CBSE)</h3><p class="tl-org">Allied International School, Gaya</p><p>95%</p></div>
+  </div>
+</section>
+
+<section class="section container" id="achievements">
+  <p class="section__num" data-reveal>02</p>
+  <h2 class="section__title" data-reveal>Achievements</h2>
+  <div class="skills">
+    <div class="card card-spotlight" data-reveal><span class="tag">Entrance exam</span><h3>JEE Main 2023</h3><p class="big">AIR 14216</p><p>98.78 percentile, among approx. 1.5 million candidates.</p></div>
+    <div class="card card-spotlight" data-reveal data-reveal-delay="80"><span class="tag">Entrance exam</span><h3>JEE Advanced</h3><p class="big">Qualified 2022 &amp; 2023</p><p>Qualified in both years, which is open only to the top JEE Main scorers.</p></div>
+    <div class="card card-spotlight" data-reveal data-reveal-delay="160"><span class="tag">Fellowship</span><h3>AlgoUniversity Tech Fellowship 2024</h3><p class="big">Stage 1 qualified</p><p>Among the top 4,000 of 20,000+ applicants advancing to Stage 2.</p></div>
+  </div>
+</section>
+
+<section class="section container" id="projects">
+  <p class="section__num" data-reveal>03</p>
+  <h2 class="section__title" data-reveal>Featured Projects</h2>
+  <div class="filters" data-reveal>
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="ai">AI / ML</button>
+    <button class="filter-btn" data-filter="vision">Vision</button>
+    <button class="filter-btn" data-filter="systems">Systems &amp; Security</button>
+  </div>
+  <div class="projects">
+    <article class="card card-spotlight project-card" data-category="ai" data-reveal>
+      <span class="tag">AI / ML · B.Tech Project</span><h3>Adaptive Local AI: Hardware-Aware LLM Router</h3><p class="date">Aug 2026 – Nov 2026</p>
+      <p>A router that decides which of four local language models should answer each question. It looks at the task type, free RAM, CPU and battery load, and whether a model is already loaded. Models that don't fit in memory are excluded, and every choice comes with a plain-language explanation. It runs fully offline as a web app and a command-line tool, including image questions.</p><ul class="metrics"><li>Benchmarked 5 models on 108 prompts across 9 categories (540 runs) with an LLM judge. No single model wins everywhere.</li><li>Routing was 17.9% faster than always using Llama and 77.5% faster than always using Qwen3 at the same judged quality. Against always-Phi it was 4.1% faster, which is not statistically significant.</li><li>Hybrid keyword + SVM task classifier: 79.7% vs 56.2% for keyword rules alone, on 64 held-out prompts.</li></ul><div class="chips"><span>Python</span><span>FastAPI</span><span>Ollama</span><span>scikit-learn</span><span>psutil</span></div><div class="links"><a href="https://github.com/shivamparth123/AI_Adaptive_2" target="_blank" rel="noopener">Code →</a></div>
+    </article>
+    <article class="card card-spotlight project-card" data-category="systems" data-reveal data-reveal-delay="80">
+      <span class="tag">Systems · DSA course</span><h3>Native Win32 Text Editor with Git-like History</h3><p class="date">Feb 2025 – Apr 2025</p>
+      <p>Normal undo/redo loses your history the moment you undo and type something new. This editor keeps every state in a tree. Each commit stores only the change from its parent, so you can branch, jump to any version, restore it or prune it.</p><ul class="metrics"><li>Rebuilds any version by walking up to the root and replaying changes. A breadth-first search with caching finds the node that matches the current text.</li><li>Tabs, commit messages, a version-tree dialog and keyboard shortcuts, all in native C++ on the Win32 API.</li><li>Limit: the history lasts for the session and is not yet saved with the file.</li></ul><div class="chips"><span>C++</span><span>Win32 API</span><span>STL</span><span>Trees / BFS</span></div><div class="links"><a href="https://github.com/shivamparth123/TextEditor" target="_blank" rel="noopener">Code →</a> <a href="https://drive.google.com/file/d/1F_j_2kGUM-tR-77NlpMlngwKTlPOQeEg/view" target="_blank" rel="noopener">Demo video →</a></div>
+    </article>
+    <article class="card card-spotlight project-card" data-category="ai" data-reveal>
+      <span class="tag">AI / ML · AI course</span><h3>RL-Based Network Congestion Control</h3><p class="date">Oct 2026 – Nov 2026</p>
+      <p>A sender has to choose its sending rate every 50 ms on a link whose capacity keeps changing. I built a Gymnasium environment for this and compared seven controllers, from a fixed rate and AIMD to Q-learning, DQN and PPO. A second, packet-level OMNeT++ simulator is linked through a TCP bridge to check the results.</p><ul class="metrics"><li>In the fast Python simulator, PPO and DQN reach about 99% link utilization with no recorded loss. AIMD reaches 73%.</li><li>In the packet-level simulator the learned policies drop (PPO 91%, DQN 89%, tabular Q 57%), so the fast model is good for training but overstates real performance.</li><li>12 generalisation tests on unseen capacity patterns, a Streamlit replay dashboard and a pytest suite.</li></ul><div class="chips"><span>PyTorch</span><span>Stable-Baselines3</span><span>Gymnasium</span><span>OMNeT++</span><span>Streamlit</span></div><div class="links"><a href="https://github.com/shivamparth123/RL_Network_Congestion_Control" target="_blank" rel="noopener">Code →</a></div>
+    </article>
+    <article class="card card-spotlight project-card" data-category="vision" data-reveal data-reveal-delay="80">
+      <span class="tag">Vision · Computer Vision course</span><h3>Smart Gym: Exercise Form, Imbalance and Fatigue</h3><p class="date">Jan 2026 – Apr 2026</p>
+      <p>A real-time gym assistant that runs on an ordinary webcam and a laptop CPU, with no wearables. It tracks 33 body points, counts reps for five exercises, scores form, flags left-right imbalance and detects fatigue from your own first three reps.</p><ul class="metrics"><li>Runs at over 40 frames per second on CPU. Rep counting was correct on 475 of 500 reps (95%).</li><li>Imbalance test: mean score 6.3 with balanced arms and 28.4 when one arm did more, and the alert fired only in the second case.</li><li>Fatigue was flagged at rep 8 of 10 in the slow-down test with no false alerts earlier. Limits: one test subject and 2D pose, so depth is ambiguous.</li></ul><div class="chips"><span>MediaPipe</span><span>OpenCV</span><span>SQLite</span><span>Streamlit</span></div><div class="links"><a href="https://github.com/shivamparth123/Gym_Form_detection" target="_blank" rel="noopener">Code →</a></div>
+    </article>
+    <article class="card card-spotlight project-card" data-category="systems" data-reveal>
+      <span class="tag">Security · Cyber Security course</span><h3>OAuth Redirect URI Attack and Fix</h3><p class="date">Jan 2026 – Apr 2026</p>
+      <p>A self-contained Docker demo of how a missing redirect_uri check lets an attacker steal a login token. A phishing email sends the victim to a fake clone, the victim approves on the real consent screen, and the token goes to the attacker while the victim still lands on their real dashboard.</p><ul class="metrics"><li>Four services: a vulnerable OAuth server, the real app, the attacker's clone with a token collector, and a fake inbox.</li><li>The fix is an exact-match check on the registered URI, which makes the server reject the attacker's address with a 403.</li><li>Also shows why prefix matching fails: myapp.com.attacker.com passes a check that only looks at the start.</li></ul><div class="chips"><span>Docker</span><span>Flask</span><span>OAuth 2.0</span><span>Security</span></div><div class="links"><a href="https://github.com/shivamparth123/OAuth-Attack" target="_blank" rel="noopener">Code →</a></div>
+    </article>
+    <article class="card card-spotlight project-card" data-category="vision" data-reveal data-reveal-delay="80">
+      <span class="tag">Vision · ML</span><h3>Real-Time Face Recognition</h3><p class="date">Jul 2025 – Nov 2025</p>
+      <p>A webcam pipeline that collects 50 photos per person, finds faces with Haar Cascade, turns them into FaceNet embeddings through DeepFace, and recognises people live with the best of four classifiers, showing the name and a confidence score.</p><ul class="metrics"><li>SVM scored best at 98.57% (KNN, Random Forest and Logistic Regression 95.24%), but on a small dataset, so some of this is likely overfitting.</li><li>Accuracy depends on lighting and camera angle, and masks break it. Next steps: a stronger detector, more people and data augmentation.</li></ul><div class="chips"><span>DeepFace</span><span>FaceNet</span><span>OpenCV</span><span>scikit-learn</span></div><div class="links"><a href="https://github.com/shivamparth123/Face_Recognition_System" target="_blank" rel="noopener">Code →</a></div>
+    </article>
+    <article class="card card-spotlight project-card" data-category="ai" data-reveal>
+      <span class="tag">AI / ML · Data</span><h3>Firm Performance Forecasting</h3><p class="date">Aug 2024 – Nov 2024, reworked 2026</p>
+      <p>Forecasts a firm's next-year income from financial services across 213 firms and 7 years. I reworked an earlier random-split version into a time-aware study, because shuffling years lets the model peek at the future.</p><ul class="metrics"><li>Compares 7 regressors with expanding-window walk-forward validation. Lasso, Ridge and Linear Regression did best (R² about 0.98), ahead of the tree ensembles.</li><li>Found that the final target block in the data is an exact duplicate, so I excluded it from scoring. Treat the results as an experiment, not a deployable forecast.</li></ul><div class="chips"><span>scikit-learn</span><span>Pandas</span><span>Streamlit</span></div><div class="links"><a href="https://github.com/shivamparth123/firm_performance" target="_blank" rel="noopener">Code →</a></div>
+    </article>
+    <article class="card card-spotlight project-card" data-category="ai" data-reveal data-reveal-delay="80">
+      <span class="tag">AI / ML · ML for Communications</span><h3>OTFS-DNN Channel Estimation</h3><p class="date">ML for Communications course project</p>
+      <p>Radio links to fast-moving receivers such as satellites and trains suffer from fractional Doppler shifts, which break the usual sparse channel-estimation methods. I implemented a zero-padded OTFS transceiver, set up the neural channel estimator from Guo et al. (IEEE TVT, 2023), and added two estimators of my own: a 1D-CNN and an attention-based network that shows which delay bins it relies on.</p><ul class="metrics"><li>Built the OTFS modulation chain and checked it round-trips to numerical precision, with a conventional pilot-based baseline for comparison.</li><li>Status: the full reproduction of the paper's gains is still in progress. I'm tracing why the detection results are not yet where they should be.</li></ul><div class="chips"><span>PyTorch</span><span>Transformers</span><span>Signal processing</span></div><div class="links"><a href="https://github.com/shivamparth123/OTFS-DNN-Channel-Estimation" target="_blank" rel="noopener">Code →</a></div>
+    </article>
+  </div>
+  <p class="more" data-reveal><a href="https://github.com/shivamparth123?tab=repositories" target="_blank" rel="noopener">See all repositories on GitHub →</a></p>
+</section>
+
+<section class="section container" id="skills">
+  <p class="section__num" data-reveal>04</p>
+  <h2 class="section__title" data-reveal>Skills</h2>
+  <div class="skills">
+    <div class="card card-spotlight" data-reveal><h3>Languages</h3><div class="chips"><span>C</span><span>C++</span><span>Python</span><span>SQL</span><span>HTML/CSS</span></div></div>
+    <div class="card card-spotlight" data-reveal data-reveal-delay="80"><h3>ML / Computer Vision</h3><div class="chips"><span>PyTorch</span><span>scikit-learn</span><span>OpenCV</span><span>MediaPipe</span><span>DeepFace</span><span>NumPy</span><span>Pandas</span><span>Matplotlib</span></div></div>
+    <div class="card card-spotlight" data-reveal data-reveal-delay="160"><h3>Development &amp; Tools</h3><div class="chips"><span>Git/GitHub</span><span>Docker</span><span>FastAPI</span><span>Flask</span><span>Streamlit</span><span>SQLite</span><span>Jupyter</span><span>Linux</span><span>OMNeT++</span><span>Wireshark</span></div></div>
+  </div>
+</section>
+
+<section class="section container" id="coursework">
+  <p class="section__num" data-reveal>05</p>
+  <h2 class="section__title" data-reveal>Coursework</h2>
+  <div class="card strongest" data-reveal><h3>Strongest grades</h3><div class="grade-row"><b class="grade">A</b><div class="chips"><span>Data Communication Networks</span></div></div><div class="grade-row"><b class="grade">A-</b><div class="chips"><span>Computer Vision</span><span>Machine Learning for Communications</span><span>Signals and Systems</span><span>Probability, Statistics &amp; Stochastic Processes</span><span>Mathematics II</span><span>Design and Analysis of Experiments</span><span>Embedded Systems</span><span>B.Tech Project (Adaptive Local AI)</span></div></div></div>
+  <div class="skills course-groups">
+    <div class="card card-spotlight" data-reveal><h3>Mathematics &amp; Statistics</h3><div class="chips"><span>Mathematics I (Calculus)</span><span>Mathematics II (Linear Algebra, Matrices &amp; Differential Equations)</span><span>Probability, Statistics &amp; Stochastic Processes</span><span>Applied Linear Algebra</span><span>Design and Analysis of Experiments</span></div></div>
+    <div class="card card-spotlight" data-reveal><h3>Core Computer Science</h3><div class="chips"><span>Data Structures and Algorithms</span><span>Design and Analysis of Algorithms</span><span>Database Systems</span><span>Operating Systems</span><span>Computer Architecture</span></div></div>
+    <div class="card card-spotlight" data-reveal><h3>AI, ML &amp; Vision</h3><div class="chips"><span>Introduction to Machine Learning</span><span>Machine Learning for Communications</span><span>Computer Vision</span><span>Artificial Intelligence</span></div></div>
+    <div class="card card-spotlight" data-reveal><h3>Networks &amp; Security</h3><div class="chips"><span>Computer Networks</span><span>Data Communication Networks</span><span>Cyber Security</span></div></div>
+    <div class="card card-spotlight" data-reveal><h3>Signals, Communication &amp; Embedded</h3><div class="chips"><span>Signals and Systems</span><span>Communication Systems</span><span>Embedded Systems</span></div></div>
+  </div>
+</section>
+
+<section class="section container" id="experience">
+  <p class="section__num" data-reveal>06</p>
+  <h2 class="section__title" data-reveal>Leadership &amp; Activities</h2>
+  <div class="timeline">
+    <div class="tl-item" data-reveal><span class="tl-date">Nov 2024 – Jan 2025</span><h3>Assistant Head, Exhibition</h3><p class="tl-org">Prometeo, IIT Jodhpur</p><p>Reached out to companies and invited them to exhibit at the fest.</p></div>
+    <div class="tl-item" data-reveal><span class="tl-date">Sep 2024 – Nov 2025</span><h3>Core Member, Event Management</h3><p class="tl-org">ACM Student Chapter, IIT Jodhpur</p></div>
+    <div class="tl-item" data-reveal><span class="tl-date">Sep 2024 – Aug 2025</span><h3>Core Member, Event Management</h3><p class="tl-org">INSIDE Game Dev Society, IIT Jodhpur</p></div>
+  </div>
+</section>
+
+<section class="section container" id="contact">
+  <p class="section__num" data-reveal>07</p>
+  <h2 class="section__title" data-reveal>Get In Touch</h2>
+  <div class="contact" data-reveal>
+    <div>
+      <h3>Let's build something together.</h3>
+      <p>I'm open to AI/ML and software internships and roles. Send a message and I'll get back to you.</p>
+      <ul class="contact__list">
+        <li>Email <a href="mailto:shivamkumaronlystudy@gmail.com">shivamkumaronlystudy@gmail.com</a></li>
+        <li>Phone <a href="tel:+919304322552">+91 93043 22552</a></li>
+        <li>LinkedIn <a href="https://www.linkedin.com/in/shivam-kumar-338988294/" target="_blank" rel="noopener">shivam-kumar</a></li>
+        <li>GitHub <a href="https://github.com/shivamparth123" target="_blank" rel="noopener">@shivamparth123</a></li>
+      </ul>
+    </div>
+    <form id="contact-form" class="form">
+      <input type="text" name="from_name" placeholder="Your name" required>
+      <input type="email" name="reply_to" placeholder="Your email" required>
+      <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+      <p id="contact-message" class="form__msg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer"><div class="container">© <span id="year">2026</span> Shivam Kumar</div></footer>
+<a href="#home" class="scroll-up" id="scroll-up" aria-label="Back to top">↑</a>
+<script src="src/js/main.js"></script>
+</body>
+</html>
