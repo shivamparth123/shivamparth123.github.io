@@ -6,7 +6,7 @@
   // ---- Contact form setup: fill these from emailjs.com to get a real "send" button.
   // Until you do, the form falls back to opening the visitor's email app.
   const EMAILJS = { service: "YOUR_SERVICE_ID", template: "YOUR_TEMPLATE_ID", key: "YOUR_PUBLIC_KEY" };
-  const TO_EMAIL = "shivamkumaronlystudy@gmail.com";
+  const TO_EMAIL = "shivamkumariitj@gmail.com";
 
   // Typing effect
   const roles = ["AI / ML Engineer", "Computer Vision Enthusiast", "Systems & Networking Explorer", "CS @ IIT Jodhpur"];
