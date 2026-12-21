@@ -120,3 +120,42 @@ main,.footer{position:relative;z-index:1}
 .shot{display:block;margin:-.2rem -.2rem 1rem;border-radius:10px;overflow:hidden;border:1px solid var(--border);background:#0e1424}
 .shot img{display:block;width:100%;height:auto}
 .shot span{display:block;font-size:.74rem;color:var(--muted);padding:.4rem .7rem;border-top:1px solid var(--border)}
+
+/* --- v3 additions --- */
+.nav__logo{display:flex;align-items:center;gap:.6rem}
+.logo-badge{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--grad);color:#fff;font:700 .85rem var(--title);box-shadow:0 0 18px rgba(99,102,241,.45)}
+.btn i{margin-right:.35rem;font-size:.9em}
+.icon-row{display:flex;gap:.7rem;margin:1.3rem 0 0}
+.icon-row a{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--surface);border:1px solid var(--border);color:var(--muted);font-size:1.1rem;transition:transform .2s,color .2s,border-color .2s}
+.icon-row a:hover{color:var(--text);border-color:var(--accent);transform:translateY(-3px)}
+.icon-row--center{justify-content:center}
+.pills{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.pills span{display:inline-flex;align-items:center;gap:.45rem;font-size:.84rem;color:var(--muted);background:var(--surface);border:1px solid var(--border);padding:.35rem .9rem;border-radius:99px}
+.pills i{color:var(--accent2)}
+.pills .pill--open{color:#6ee7b7}.pills .pill--open i{color:#34d399}
+.home{position:relative;padding-bottom:5rem}
+.scroll-hint{position:absolute;bottom:1.2rem;left:50%;transform:translateX(-50%);transition:opacity .3s}
+.scroll-hint.gone{opacity:0;pointer-events:none}
+.mouse{display:block;width:26px;height:42px;border:2px solid var(--muted);border-radius:14px;position:relative}
+.mouse i{position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--accent2);animation:wheel 1.6s infinite}
+@keyframes wheel{0%{opacity:1;transform:translateY(0)}80%{opacity:0;transform:translateY(14px)}100%{opacity:0}}
+.chips.icons span{display:inline-flex;align-items:center;gap:.45rem;padding:.25rem .8rem;font-size:.82rem}
+.chips.icons i{font-size:1.05rem;color:var(--accent2)}
+.chips.icons i[class*="devicon"]{color:inherit}
+.chips.icons i.colored{color:unset}
+.shot--ill{position:relative}
+.ill-badge{position:absolute;top:.5rem;left:.5rem;font:600 .62rem "Inter",sans-serif;text-transform:uppercase;letter-spacing:.08em;font-style:normal;color:#fff;background:rgba(99,102,241,.85);padding:.15rem .5rem;border-radius:6px;z-index:1}
+.footer__in{display:flex;flex-direction:column;align-items:center;gap:.4rem}
+.footer__name{font:700 1.6rem var(--title);color:var(--text)}
+.footer__name span{color:var(--accent)}
+.footer__roles{color:var(--muted);font-size:.92rem}
+.footer__copy{margin-top:1rem;color:#64748b;font-size:.84rem}
+@media(max-width:560px){.logo-text{display:none}.scroll-hint{display:none}}
+
+.ico{width:1.25rem;height:1.25rem;display:block}
+.nav__logo .logo-badge{color:#fff}
+.nav__logo .logo-text{color:var(--text)}
+@media(max-width:1180px){.logo-text{display:none}}
+
+.nav.container{max-width:1200px}
+@media(max-width:1279px){.logo-text{display:none}}

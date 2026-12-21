@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" role="img" aria-label="Illustration of a face detection box and the recognition pipeline"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f19"/><stop offset="1" stop-color="#1b1f45"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1f2a48" stroke-width="1"/></pattern>
+<filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="600" height="300" fill="url(#bg)"/><rect width="600" height="300" fill="url(#grid)" opacity=".55"/>
+<g stroke="#6366f1" stroke-width="2" fill="none" filter="url(#g)"><ellipse cx="150" cy="150" rx="60" ry="76"/>
+<ellipse cx="128" cy="128" rx="11" ry="6"/><ellipse cx="172" cy="128" rx="11" ry="6"/>
+<path d="M115 114Q128 108 141 114M159 114Q172 108 185 114"/><path d="M150 134L143 166L157 166"/><path d="M132 190Q150 204 168 190"/></g>
+<g stroke="#06b6d4" stroke-width="1" opacity=".7" fill="none"><path d="M128 128L150 134L172 128M128 128L143 166L132 190M172 128L157 166L168 190M132 190L150 204L168 190M105 150L128 128M195 150L172 128M105 150L132 190M195 150L168 190"/></g>
+<g fill="#f8fafc" filter="url(#g)"><circle cx="128" cy="128" r="3.5"/><circle cx="172" cy="128" r="3.5"/><circle cx="150" cy="134" r="3.5"/><circle cx="143" cy="166" r="3.5"/><circle cx="157" cy="166" r="3.5"/><circle cx="132" cy="190" r="3.5"/><circle cx="168" cy="190" r="3.5"/><circle cx="150" cy="204" r="3.5"/><circle cx="105" cy="150" r="3.5"/><circle cx="195" cy="150" r="3.5"/></g>
+<g stroke="#34d399" stroke-width="3" fill="none" stroke-linecap="round" filter="url(#g)"><path d="M76 82V62H96M204 62H224V82M224 218V238H204M96 238H76V218"/></g>
+<rect x="76" y="244" width="104" height="22" rx="4" fill="#34d399"/><text x="88" y="259" font-size="12" font-weight="700" fill="#06251b" font-family="Inter,system-ui,Arial,sans-serif">Person A · match</text>
+<g font-family="Inter,system-ui,Arial,sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">
+<rect x="330" y="26" width="240" height="38" rx="10" fill="#6366f1" opacity=".25" stroke="#6366f1"/><text x="450" y="50">Webcam</text>
+<rect x="330" y="80" width="240" height="38" rx="10" fill="#6366f1" opacity=".25" stroke="#6366f1"/><text x="450" y="104">Haar Cascade: find the face</text>
+<rect x="330" y="134" width="240" height="38" rx="10" fill="#06b6d4" opacity=".22" stroke="#06b6d4"/><text x="450" y="158">DeepFace + FaceNet: embedding</text>
+<rect x="330" y="226" width="240" height="38" rx="10" fill="#34d399" opacity=".2" stroke="#34d399"/><text x="450" y="250">SVM / KNN / RF / LR: who is it?</text></g>
+<g stroke="#94a3b8" stroke-width="2" fill="none"><path d="M450 64V80M450 118V134M450 210V226"/></g>
+<g fill="#06b6d4"><rect x="356" y="186" width="8" height="14" rx="2"/><rect x="370" y="180" width="8" height="26" rx="2"/><rect x="384" y="190" width="8" height="10" rx="2"/><rect x="398" y="178" width="8" height="30" rx="2"/><rect x="412" y="184" width="8" height="18" rx="2"/><rect x="426" y="176" width="8" height="32" rx="2"/><rect x="440" y="188" width="8" height="12" rx="2"/><rect x="454" y="182" width="8" height="22" rx="2"/><rect x="468" y="190" width="8" height="10" rx="2"/><rect x="482" y="180" width="8" height="26" rx="2"/><rect x="496" y="186" width="8" height="14" rx="2"/><rect x="510" y="177" width="8" height="30" rx="2"/><rect x="524" y="184" width="8" height="18" rx="2"/></g>
+</svg>

@@ -20,6 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
 <link rel="stylesheet" href="src/css/styles.css">
 </head>
 <body>
@@ -30,7 +32,7 @@
 
 <header class="header" id="header">
   <nav class="nav container">
-    <a href="#home" class="nav__logo">Shivam<span>.</span></a>
+    <a href="#home" class="nav__logo"><span class="logo-badge">SK</span><span class="logo-text">Shivam Kumar</span></a>
     <div class="nav__menu" id="nav-menu">
       <ul class="nav__list">
         <li><a href="#home" class="nav__link">Home</a></li>
@@ -53,24 +55,29 @@
 <section class="home container" id="home">
   <div class="home__grid">
     <div class="home__content">
-      <span class="badge"><i></i>Open to internships &amp; full-time roles</span>
       <p class="home__hi">Hi, I'm</p>
       <h1 class="home__name">Shivam Kumar</h1>
       <h2 class="home__role"><span id="typed"></span><span class="cursor"></span></h2>
-      <p class="home__text">Final-year B.Tech student at <b>IIT Jodhpur</b> (Engineering Science with Computer Science and Electrical Engineering domains, major in Computer Science). I build machine learning, computer vision and networked-systems projects, and I'm aiming to work as an AI engineer.</p>
+      <p class="home__text">Final-year B.Tech student at <b>IIT Jodhpur</b> (Engineering Science with Computer Science and Electrical Engineering domains, major in Computer Science). I build machine learning, computer vision and networked-systems projects, and I enjoy the mathematics behind them. I'm aiming to work as an AI engineer.</p>
       <div class="domains"><span class="domains__label">Domains</span><span>Computer Science &amp; Engineering</span><span>Electrical Engineering</span></div>
       <div class="home__buttons">
-        <a href="Shivam_Kumar_Resume.pdf" class="btn">Download Resume</a>
-        <a href="#projects" class="btn btn--ghost">See my work</a>
+        <a href="Shivam_Kumar_Resume.pdf" class="btn"><i class="fa-solid fa-download"></i> Download Resume</a>
+        <a href="#projects" class="btn btn--ghost"><i class="fa-solid fa-arrow-down"></i> See my work</a>
       </div>
-      <div class="home__social">
-        <a href="https://github.com/shivamparth123" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/shivam-kumar-338988294/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="mailto:shivamkumariitj@gmail.com">Email</a>
+      <div class="icon-row">
+        <a href="https://github.com/shivamparth123" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+        <a href="https://www.linkedin.com/in/shivam-kumar-338988294/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="3.5" fill="currentColor"/><g fill="#0b0f19"><circle cx="7.6" cy="8" r="1.5"/><rect x="6.3" y="10.3" width="2.6" height="7.2"/><path d="M10.6 10.3h2.5v1.05c.4-.75 1.2-1.25 2.35-1.25 2.1 0 3 1.25 3 3.4v4h-2.6v-3.6c0-1.05-.4-1.6-1.3-1.6-.95 0-1.35.65-1.35 1.65v3.55h-2.6z"/></g></svg></a>
+        <a href="mailto:shivamkumariitj@gmail.com" aria-label="Email"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7.5l8 6 8-6"/></svg></a>
+      </div>
+      <div class="pills">
+        <span><i class="fa-solid fa-location-dot"></i> Jodhpur, India</span>
+        <span><i class="fa-solid fa-graduation-cap"></i> IIT Jodhpur</span>
+        <span class="pill--open"><i class="fa-solid fa-briefcase"></i> Open to internships &amp; full-time roles</span>
       </div>
     </div>
     <div class="home__photo"><img src="src/img/profile.jpg" alt="Shivam Kumar" width="320" height="320"></div>
   </div>
+  <a href="#about" class="scroll-hint" aria-label="Scroll down"><span class="mouse"><i></i></span></a>
 </section>
 
 <section class="section container" id="about">
@@ -78,8 +85,8 @@
   <h2 class="section__title" data-reveal>About Me</h2>
   <div class="about" data-reveal>
     <div>
-      <p>I'm from Gaya, Bihar. I joined IIT Jodhpur in 2023 in the BS Physics programme. After my first year I moved to Engineering Science under the institute's branch-change policy, where I work across two domains, Computer Science and Electrical Engineering, with a major in Computer Science (graduating 2027).</p>
-      <p>Most of my projects started as course assignments that I pushed further: reinforcement learning for network congestion, real-time computer vision for gym form, a text editor with Git-like history, and an AI router that runs on your own laptop. The electrical side shows up in my work on signals, communication systems, embedded systems and ML for communications. I like finding out how things work under the hood, and I try to report results the honest way, including where something doesn't work yet.</p>
+      <p>I'm from Gaya, Bihar. I joined IIT Jodhpur in 2023 in the BS Physics programme and moved to Engineering Science after my first year. Here I work across two domains, Computer Science and Electrical Engineering, with a major in Computer Science (graduating 2027).</p>
+      <p>Most of my projects started as course assignments that I pushed further: reinforcement learning for network congestion, real-time computer vision for gym form, a text editor with Git-like history, and an AI router that runs on your own laptop. The electrical side shows up in my work on signals, communication systems, embedded systems and ML for communications. I also have a real interest in mathematics, especially the linear algebra, probability and statistics behind machine learning, and some of my stronger grades are there: Mathematics II, Probability &amp; Stochastic Processes, and Design and Analysis of Experiments. I like finding out how things work under the hood, and I try to report results the honest way, including where something doesn't work yet.</p>
       <p>Outside code I help run events: I was a core member of the ACM Student Chapter and Assistant Head of the Exhibition vertical at Prometeo, our technical and entrepreneurial fest.</p>
     </div>
     <div class="stats">
@@ -90,7 +97,7 @@
   </div>
   <h3 class="sub-title" data-reveal>Education</h3>
   <div class="timeline">
-    <div class="tl-item" data-reveal><span class="tl-date">2023 – 2027</span><h3>B.Tech, Engineering Science (Domains: Computer Science &amp; Engineering and Electrical Engineering, Major in Computer Science)</h3><p class="tl-org">Indian Institute of Technology Jodhpur</p><p>CPI 7.93 (till 7th semester). </p></div>
+    <div class="tl-item" data-reveal><span class="tl-date">2023 – 2027</span><h3>B.Tech, Engineering Science (Domains: Computer Science &amp; Engineering and Electrical Engineering, Major in Computer Science)</h3><p class="tl-org">Indian Institute of Technology Jodhpur</p><p>CPI 7.93 (till 7th semester). Moved from the BS Physics programme after the first year.</p></div>
     <div class="tl-item" data-reveal><span class="tl-date">2022</span><h3>Class XII (BSBE)</h3><p class="tl-org">Gaya College, Gaya</p><p>87.8%</p></div>
     <div class="tl-item" data-reveal><span class="tl-date">2020</span><h3>Class X (CBSE)</h3><p class="tl-org">Allied International School, Gaya</p><p>95%</p></div>
   </div>
@@ -132,18 +139,22 @@
       <p>A sender has to choose its sending rate every 50 ms on a link whose capacity keeps changing. I built a Gymnasium environment for this and compared seven controllers, from a fixed rate and AIMD to Q-learning, DQN and PPO. A second, packet-level OMNeT++ simulator is linked through a TCP bridge to check the results.</p><ul class="metrics"><li>In the fast Python simulator, PPO and DQN reach about 99% link utilization with no recorded loss. AIMD reaches 73%.</li><li>In the packet-level simulator the learned policies drop (PPO 91%, DQN 89%, tabular Q 57%), so the fast model is good for training but overstates real performance.</li><li>12 generalisation tests on unseen capacity patterns, a Streamlit replay dashboard and a pytest suite.</li></ul><div class="chips"><span>PyTorch</span><span>Stable-Baselines3</span><span>Gymnasium</span><span>OMNeT++</span><span>Streamlit</span></div><div class="links"><a href="https://github.com/shivamparth123/RL_Network_Congestion_Control" target="_blank" rel="noopener">Code →</a></div>
     </article>
     <article class="card card-spotlight project-card" data-category="vision" data-reveal data-reveal-delay="80">
+      <a class="shot shot--ill" href="src/img/ill-gym.svg" target="_blank" rel="noopener"><em class="ill-badge">Illustration</em><img src="src/img/ill-gym.svg" alt="Illustration of pose landmarks, joint angle, asymmetry and fatigue" loading="lazy"><span>Illustration of how Smart Gym reads a rep: pose, angle, asymmetry, fatigue</span></a>
       <span class="tag">Vision · Computer Vision course</span><h3>Smart Gym: Exercise Form, Imbalance and Fatigue</h3><p class="date">Jan 2026 – Apr 2026</p>
       <p>A real-time gym assistant that runs on an ordinary webcam and a laptop CPU, with no wearables. It tracks 33 body points, counts reps for five exercises, scores form, flags left-right imbalance and detects fatigue from your own first three reps.</p><ul class="metrics"><li>Runs at over 40 frames per second on CPU. Rep counting was correct on 475 of 500 reps (95%).</li><li>Imbalance test: mean score 6.3 with balanced arms and 28.4 when one arm did more, and the alert fired only in the second case.</li><li>Fatigue was flagged at rep 8 of 10 in the slow-down test with no false alerts earlier. Limits: one test subject and 2D pose, so depth is ambiguous.</li></ul><div class="chips"><span>MediaPipe</span><span>OpenCV</span><span>SQLite</span><span>Streamlit</span></div><div class="links"><a href="https://github.com/shivamparth123/Gym_Form_detection" target="_blank" rel="noopener">Code →</a></div>
     </article>
     <article class="card card-spotlight project-card" data-category="systems" data-reveal>
+      <a class="shot" href="src/img/proj-oauth.jpg" target="_blank" rel="noopener"><img src="src/img/proj-oauth.jpg" alt="Screenshots of the OAuth demo app login page and the attacker console showing a stolen token" loading="lazy"><span>Real demo screenshots: the app's login page, and the attacker's console after the token arrives</span></a>
       <span class="tag">Security · Cyber Security course</span><h3>OAuth Redirect URI Attack and Fix</h3><p class="date">Jan 2026 – Apr 2026</p>
-      <p>A self-contained Docker demo of how a missing redirect_uri check lets an attacker steal a login token. A phishing email sends the victim to a fake clone, the victim approves on the real consent screen, and the token goes to the attacker while the victim still lands on their real dashboard.</p><ul class="metrics"><li>Four services: a vulnerable OAuth server, the real app, the attacker's clone with a token collector, and a fake inbox.</li><li>The fix is an exact-match check on the registered URI, which makes the server reject the attacker's address with a 403.</li><li>Also shows why prefix matching fails: myapp.com.attacker.com passes a check that only looks at the start.</li></ul><div class="chips"><span>Docker</span><span>Flask</span><span>OAuth 2.0</span><span>Security</span></div><div class="links"><a href="https://github.com/shivamparth123/OAuth-Attack" target="_blank" rel="noopener">Code →</a></div>
+      <p>A self-contained Docker demo of how a missing redirect_uri check lets an attacker steal a login token. A phishing email sends the victim to a fake clone, the victim approves on the real consent screen, and the token goes to the attacker while the victim still lands on their real dashboard.</p><ul class="metrics"><li>Four services: a vulnerable OAuth server, the real app, the attacker's clone with a token collector, and a fake inbox.</li><li>The fix is an exact-match check on the registered URI, which makes the server reject the attacker's address with a 403.</li><li>Also shows why prefix matching fails: myapp.com.attacker.com passes a check that only looks at the start.</li></ul><div class="chips"><span>Docker</span><span>Flask</span><span>OAuth 2.0</span><span>Security</span></div><div class="links"><a href="https://github.com/shivamparth123/OAuth-Attack" target="_blank" rel="noopener">Code →</a> <a href="src/img/oauth-attack-flow.jpg" target="_blank" rel="noopener">Attack-flow diagram →</a></div>
     </article>
     <article class="card card-spotlight project-card" data-category="vision" data-reveal data-reveal-delay="80">
+      <a class="shot shot--ill" href="src/img/ill-face.svg" target="_blank" rel="noopener"><em class="ill-badge">Illustration</em><img src="src/img/ill-face.svg" alt="Illustration of face detection and the recognition pipeline" loading="lazy"><span>Illustration of the pipeline: detect, embed, classify</span></a>
       <span class="tag">Vision · ML</span><h3>Real-Time Face Recognition</h3><p class="date">Jul 2025 – Nov 2025</p>
       <p>A webcam pipeline that collects 50 photos per person, finds faces with Haar Cascade, turns them into FaceNet embeddings through DeepFace, and recognises people live with the best of four classifiers, showing the name and a confidence score.</p><ul class="metrics"><li>SVM scored best at 98.57% (KNN, Random Forest and Logistic Regression 95.24%), but on a small dataset, so some of this is likely overfitting.</li><li>Accuracy depends on lighting and camera angle, and masks break it. Next steps: a stronger detector, more people and data augmentation.</li></ul><div class="chips"><span>DeepFace</span><span>FaceNet</span><span>OpenCV</span><span>scikit-learn</span></div><div class="links"><a href="https://github.com/shivamparth123/Face_Recognition_System" target="_blank" rel="noopener">Code →</a></div>
     </article>
     <article class="card card-spotlight project-card" data-category="ai" data-reveal>
+      <a class="shot shot--ill" href="src/img/ill-firm.svg" target="_blank" rel="noopener"><em class="ill-badge">Illustration</em><img src="src/img/ill-firm.svg" alt="Illustration of walk-forward validation on a time series" loading="lazy"><span>Illustration of walk-forward validation: train on the past, test on the next year</span></a>
       <span class="tag">AI / ML · Data</span><h3>Firm Performance Forecasting</h3><p class="date">Aug 2024 – Nov 2024, reworked 2026</p>
       <p>Forecasts a firm's next-year income from financial services across 213 firms and 7 years. I reworked an earlier random-split version into a time-aware study, because shuffling years lets the model peek at the future.</p><ul class="metrics"><li>Compares 7 regressors with expanding-window walk-forward validation. Lasso, Ridge and Linear Regression did best (R² about 0.98), ahead of the tree ensembles.</li><li>Found that the final target block in the data is an exact duplicate, so I excluded it from scoring. Treat the results as an experiment, not a deployable forecast.</li></ul><div class="chips"><span>scikit-learn</span><span>Pandas</span><span>Streamlit</span></div><div class="links"><a href="https://github.com/shivamparth123/firm_performance" target="_blank" rel="noopener">Code →</a></div>
     </article>
@@ -160,9 +171,10 @@
   <p class="section__num" data-reveal>04</p>
   <h2 class="section__title" data-reveal>Skills</h2>
   <div class="skills">
-    <div class="card card-spotlight" data-reveal><h3>Languages</h3><div class="chips"><span>C</span><span>C++</span><span>Python</span><span>SQL</span><span>HTML/CSS</span></div></div>
-    <div class="card card-spotlight" data-reveal data-reveal-delay="80"><h3>ML / Computer Vision</h3><div class="chips"><span>PyTorch</span><span>scikit-learn</span><span>OpenCV</span><span>MediaPipe</span><span>DeepFace</span><span>NumPy</span><span>Pandas</span><span>Matplotlib</span></div></div>
-    <div class="card card-spotlight" data-reveal data-reveal-delay="160"><h3>Development &amp; Tools</h3><div class="chips"><span>Git/GitHub</span><span>Docker</span><span>FastAPI</span><span>Flask</span><span>Streamlit</span><span>SQLite</span><span>Jupyter</span><span>Linux</span><span>OMNeT++</span><span>Wireshark</span></div></div>
+    <div class="card card-spotlight" data-reveal><h3>Languages</h3><div class="chips icons"><span><i class="devicon-c-plain colored"></i>C</span><span><i class="devicon-cplusplus-plain colored"></i>C++</span><span><i class="devicon-python-plain colored"></i>Python</span><span><i class="fa-solid fa-database"></i>SQL</span><span><i class="devicon-html5-plain colored"></i>HTML/CSS</span></div></div>
+    <div class="card card-spotlight" data-reveal data-reveal-delay="80"><h3>ML / Computer Vision</h3><div class="chips icons"><span><i class="devicon-pytorch-original colored"></i>PyTorch</span><span><i class="devicon-scikitlearn-plain colored"></i>scikit-learn</span><span><i class="devicon-opencv-plain colored"></i>OpenCV</span><span><i class="fa-solid fa-person-running"></i>MediaPipe</span><span><i class="fa-solid fa-face-smile"></i>DeepFace</span><span><i class="devicon-numpy-original colored"></i>NumPy</span><span><i class="devicon-pandas-original colored"></i>Pandas</span><span><i class="devicon-matplotlib-plain colored"></i>Matplotlib</span></div></div>
+    <div class="card card-spotlight" data-reveal data-reveal-delay="160"><h3>Tools</h3><div class="chips icons"><span><i class="devicon-vscode-plain colored"></i>VS Code</span><span><i class="devicon-git-plain colored"></i>Git/GitHub</span><span><i class="devicon-docker-plain colored"></i>Docker</span><span><i class="devicon-linux-plain"></i>Linux</span><span><i class="devicon-jupyter-plain colored"></i>Jupyter</span><span><i class="fa-solid fa-network-wired"></i>Cisco Packet Tracer</span><span><i class="fa-solid fa-magnifying-glass"></i>Wireshark</span><span><i class="fa-solid fa-diagram-project"></i>OMNeT++</span><span><i class="devicon-fastapi-plain colored"></i>FastAPI</span><span><i class="devicon-flask-original"></i>Flask</span><span><i class="fa-solid fa-chart-line"></i>Streamlit</span><span><i class="devicon-sqlite-plain colored"></i>SQLite</span></div></div>
+    <div class="card card-spotlight" data-reveal><h3>Mathematics</h3><div class="chips"><span>Calculus</span><span>Linear Algebra</span><span>Differential Equations</span><span>Probability &amp; Statistics</span><span>Design of Experiments</span></div></div>
   </div>
 </section>
 
@@ -214,7 +226,17 @@
 </section>
 </main>
 
-<footer class="footer"><div class="container">© <span id="year">2026</span> Shivam Kumar</div></footer>
+<footer class="footer"><div class="container footer__in">
+  <p class="footer__name">Shivam <span>Kumar</span></p>
+  <p class="footer__roles">Aspiring AI Engineer · Machine Learning · Computer Vision · Systems</p>
+  <div class="icon-row icon-row--center">
+    <a href="https://github.com/shivamparth123" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+    <a href="https://www.linkedin.com/in/shivam-kumar-338988294/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="3.5" fill="currentColor"/><g fill="#0b0f19"><circle cx="7.6" cy="8" r="1.5"/><rect x="6.3" y="10.3" width="2.6" height="7.2"/><path d="M10.6 10.3h2.5v1.05c.4-.75 1.2-1.25 2.35-1.25 2.1 0 3 1.25 3 3.4v4h-2.6v-3.6c0-1.05-.4-1.6-1.3-1.6-.95 0-1.35.65-1.35 1.65v3.55h-2.6z"/></g></svg></a>
+    <a href="https://www.instagram.com/shivam_kr._09/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+    <a href="mailto:shivamkumariitj@gmail.com" aria-label="Email"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7.5l8 6 8-6"/></svg></a>
+  </div>
+  <p class="footer__copy">© <span id="year">2026</span> Shivam Kumar. All rights reserved.</p>
+</div></footer>
 <a href="#home" class="scroll-up" id="scroll-up" aria-label="Back to top">↑</a>
 <script src="src/js/main.js"></script>
 </body>
