@@ -159,3 +159,4 @@ main,.footer{position:relative;z-index:1}
 
 .nav.container{max-width:1200px}
 @media(max-width:1279px){.logo-text{display:none}}
+.about p b{color:var(--text);font-weight:600}
